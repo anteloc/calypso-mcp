@@ -1,0 +1,229 @@
+<mxfile host="Electron" pages="2">
+  <diagram name="Happy Path" id="OTVMffy3DiIhsUieg9du">
+    <mxGraphModel dx="2536" dy="1006" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="6DUgtowpvopKckz14M2w-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="" vertex="1">
+          <mxGeometry height="480" width="280" x="230" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-3" edge="1" parent="1" source="6DUgtowpvopKckz14M2w-4" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=14;endArrow=open;endSize=14;sourcePerimeterSpacing=8;targetPerimeterSpacing=8;curved=1;exitX=0.875;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.008;entryY=0.463;entryDx=0;entryDy=0;" target="6DUgtowpvopKckz14M2w-22" value="">
+          <mxGeometry relative="1" width="140" as="geometry">
+            <Array as="points">
+              <mxPoint x="90" y="310" />
+            </Array>
+            <mxPoint y="280" as="sourcePoint" />
+            <mxPoint x="140" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-44" edge="1" parent="1" source="6DUgtowpvopKckz14M2w-4" style="edgeStyle=none;curved=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=14;endArrow=open;endSize=14;sourcePerimeterSpacing=8;targetPerimeterSpacing=8;strokeColor=#82b366;strokeWidth=2;align=center;verticalAlign=middle;fontColor=default;labelBackgroundColor=default;fillColor=#d5e8d4;" target="6DUgtowpvopKckz14M2w-43">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-170" y="640" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-48" edge="1" parent="1" source="6DUgtowpvopKckz14M2w-4" style="edgeStyle=none;curved=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=14;endArrow=open;endSize=14;sourcePerimeterSpacing=8;targetPerimeterSpacing=8;strokeColor=#82b366;strokeWidth=2;align=center;verticalAlign=middle;fontColor=default;labelBackgroundColor=default;fillColor=#d5e8d4;" target="6DUgtowpvopKckz14M2w-34">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-290" y="440" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-4" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;perimeter=cloudPerimeter;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=20;fillColor=#fff2cc;strokeColor=#d6b656;" value="Haiku" vertex="1">
+          <mxGeometry height="80" width="120" x="-165" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-6" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="" vertex="1">
+          <mxGeometry height="80" width="120" x="750" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-7" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="" vertex="1">
+          <mxGeometry height="80" width="120" x="770" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-52" edge="1" parent="1" source="6DUgtowpvopKckz14M2w-8" style="edgeStyle=none;curved=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=14;endArrow=open;endSize=14;sourcePerimeterSpacing=8;targetPerimeterSpacing=8;" target="6DUgtowpvopKckz14M2w-43">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-8" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="&lt;div&gt;&amp;lt;&amp;lt;specialist&amp;gt;&amp;gt;&lt;/div&gt;prompt&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;A&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="790" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-26" edge="1" parent="1" source="6DUgtowpvopKckz14M2w-20" style="edgeStyle=none;curved=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=14;endArrow=open;endSize=14;sourcePerimeterSpacing=8;targetPerimeterSpacing=8;startArrow=open;startFill=1;" target="6DUgtowpvopKckz14M2w-6">
+          <mxGeometry relative="1" x="-0.0025" as="geometry">
+            <Array as="points">
+              <mxPoint x="590" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-28" edge="1" parent="1" source="6DUgtowpvopKckz14M2w-20" style="edgeStyle=none;curved=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=14;endArrow=open;endSize=14;sourcePerimeterSpacing=8;targetPerimeterSpacing=8;strokeColor=#9673a6;strokeWidth=2;align=center;verticalAlign=middle;fontColor=default;labelBackgroundColor=default;fillColor=#e1d5e7;" target="6DUgtowpvopKckz14M2w-22">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-20" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;perimeter=cloudPerimeter;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;strokeColor=#9673a6;align=center;verticalAlign=middle;fontSize=20;fillColor=#e1d5e7;" value="Jev" vertex="1">
+          <mxGeometry height="80" width="120" x="280" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=20;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="FastMCP v4" vertex="1">
+          <mxGeometry height="30" width="130" x="310" y="755" as="geometry" />
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-22" parent="1" style="whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;strokeColor=default;align=center;verticalAlign=middle;fontSize=20;fontColor=default;fillColor=default;" value="Prompt&lt;div&gt;selector&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="120" x="280" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-24" edge="1" parent="1" source="6DUgtowpvopKckz14M2w-22" style="edgeStyle=none;curved=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.55;entryY=0.95;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=14;endArrow=open;endSize=14;sourcePerimeterSpacing=8;targetPerimeterSpacing=8;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;" target="6DUgtowpvopKckz14M2w-20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="320" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=20;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontStyle=2" value="&quot;Best prompt for task A&quot;" vertex="1">
+          <mxGeometry height="30" width="250" x="60" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=20;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="Select best specialist prompt:&amp;nbsp;&lt;div&gt;&lt;i&gt;&quot;A prompt for task A&quot;&lt;/i&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="240" x="510" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-30" edge="1" parent="1" source="6DUgtowpvopKckz14M2w-22" style="edgeStyle=none;curved=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=14;endArrow=open;endSize=14;sourcePerimeterSpacing=8;targetPerimeterSpacing=8;" target="6DUgtowpvopKckz14M2w-4">
+          <mxGeometry relative="1" x="-0.5571" as="geometry">
+            <Array as="points">
+              <mxPoint x="210" y="470" />
+              <mxPoint x="40" y="505" />
+            </Array>
+            <mxPoint x="143.19999999999982" y="525.2" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=18;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontColor=default;" value="prompt_id=prompt_A." vertex="1">
+          <mxGeometry height="70" width="260" x="-70" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=20;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontStyle=2" value="&quot;Best prompt for task A&quot;" vertex="1">
+          <mxGeometry height="30" width="250" x="-32" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-38" edge="1" parent="1" source="6DUgtowpvopKckz14M2w-34" style="edgeStyle=none;curved=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=14;endArrow=open;endSize=14;sourcePerimeterSpacing=8;targetPerimeterSpacing=8;" target="6DUgtowpvopKckz14M2w-4" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-290" y="300" />
+            </Array>
+            <mxPoint x="-308" y="365" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-34" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=middle;html=1;outlineConnect=0;labelPerimeter=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;strokeColor=default;align=center;fontSize=20;fontColor=default;fillColor=default;" value="User" vertex="1">
+          <mxGeometry height="90" width="60" x="-520" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=20;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontStyle=2" value="&quot;Perform task A&quot;" vertex="1">
+          <mxGeometry height="30" width="210" x="-400" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-43" parent="1" style="whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;strokeColor=default;align=center;verticalAlign=middle;fontSize=20;fontColor=default;fillColor=default;" value="Task&lt;div&gt;executor&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="120" x="280" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-47" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=18;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontColor=default;" value="&lt;span style=&quot;font-style: normal;&quot;&gt;prompt_id=prompt_A.&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;span style=&quot;font-style: normal;&quot;&gt;task=&lt;/span&gt;&quot;Perform task A&quot;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="210" x="-80" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-49" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=18;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontStyle=2" value="&quot;Working, agent assigned:&amp;nbsp;&lt;div&gt;Happy Penguin!&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="225" x="-415" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-56" edge="1" parent="1" source="6DUgtowpvopKckz14M2w-50" style="edgeStyle=none;curved=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=14;endArrow=open;endSize=14;sourcePerimeterSpacing=8;targetPerimeterSpacing=8;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;dashed=1;dashPattern=8 8;" target="6DUgtowpvopKckz14M2w-43">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="580" y="750" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-63" connectable="0" parent="6DUgtowpvopKckz14M2w-56" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&amp;lt;&amp;lt;async&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="0.1021" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-50" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;perimeter=cloudPerimeter;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=20;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Haiku" vertex="1">
+          <mxGeometry height="80" width="120" x="820" y="675" as="geometry" />
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-53" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=20;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontStyle=2" value="&quot;&amp;lt;prompt A contents&amp;gt;&quot;" vertex="1">
+          <mxGeometry height="30" width="340" x="510" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-54" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=18;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontColor=default;" value="&lt;div&gt;agent_name=&quot;Happy Penguin&quot;&lt;/div&gt;sys_prompt=&quot;&amp;lt;prompt A contents&amp;gt;&quot;&lt;div&gt;task=&quot;Perform task A&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="350" x="580" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-55" edge="1" parent="1" source="6DUgtowpvopKckz14M2w-43" style="edgeStyle=none;curved=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.16;entryY=0.55;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=14;endArrow=open;endSize=14;sourcePerimeterSpacing=8;targetPerimeterSpacing=8;" target="6DUgtowpvopKckz14M2w-50">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="570" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-57" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="&lt;div&gt;&amp;lt;&amp;lt;sys prompt&amp;gt;&amp;gt;&lt;/div&gt;Interactive&lt;div&gt;assistant&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="-180" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-58" edge="1" parent="1" source="6DUgtowpvopKckz14M2w-57" style="edgeStyle=none;curved=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.4;entryY=0.1;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=14;endArrow=open;endSize=14;sourcePerimeterSpacing=8;targetPerimeterSpacing=8;" target="6DUgtowpvopKckz14M2w-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-59" edge="1" parent="1" source="6DUgtowpvopKckz14M2w-43" style="edgeStyle=none;curved=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.31;entryY=0.8;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=14;endArrow=open;endSize=14;sourcePerimeterSpacing=8;targetPerimeterSpacing=8;dashed=1;dashPattern=12 12;strokeWidth=2;" target="6DUgtowpvopKckz14M2w-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-340" y="830" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-64" connectable="0" parent="6DUgtowpvopKckz14M2w-59" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&amp;lt;&amp;lt;async&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0449" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-60" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=18;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontColor=default;" value="agent=&quot;Happy Penguin&quot;&lt;div&gt;report=&quot;&amp;lt;report result&amp;gt;&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="300" x="530" y="755" as="geometry" />
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-61" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=18;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontStyle=2;fontColor=default;" value="&quot;Agent Happy Penguin&amp;nbsp;&lt;div&gt;finished task A with result. &amp;lt;whatever&amp;gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="65" width="300" x="-500" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-62" edge="1" parent="1" source="6DUgtowpvopKckz14M2w-4" style="edgeStyle=none;curved=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=14;endArrow=open;endSize=14;sourcePerimeterSpacing=8;targetPerimeterSpacing=8;strokeColor=#82b366;strokeWidth=2;align=center;verticalAlign=middle;fontColor=default;labelBackgroundColor=default;fillColor=#d5e8d4;entryX=1;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="6DUgtowpvopKckz14M2w-34">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-360" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6DUgtowpvopKckz14M2w-65" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=18;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontColor=default;" value="prompt_id=prompt_A." vertex="1">
+          <mxGeometry height="70" width="260" x="360" y="185" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="HfiRh7W1m0K3GMaixQhU" name="Page-2">
+    <mxGraphModel dx="1631" dy="812" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hxcMMMkfZtrT0rHP_S-D-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="" vertex="1">
+          <mxGeometry height="180" width="280" x="829" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="hxcMMMkfZtrT0rHP_S-D-2" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;perimeter=cloudPerimeter;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;strokeColor=#d79b00;align=center;verticalAlign=middle;fontSize=20;fillColor=#ffe6cc;" value="Opus" vertex="1">
+          <mxGeometry height="80" width="120" x="559" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="hxcMMMkfZtrT0rHP_S-D-3" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="Skill X" vertex="1">
+          <mxGeometry height="80" width="120" x="1569" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="hxcMMMkfZtrT0rHP_S-D-4" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="Subskill X1" vertex="1">
+          <mxGeometry height="80" width="120" x="1439" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="hxcMMMkfZtrT0rHP_S-D-5" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="Subskill X2" vertex="1">
+          <mxGeometry height="80" width="120" x="1579" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="hxcMMMkfZtrT0rHP_S-D-6" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="" vertex="1">
+          <mxGeometry height="80" width="60" x="469" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="hxcMMMkfZtrT0rHP_S-D-7" parent="1" style="sketch=0;aspect=fixed;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#00188D;shape=mxgraph.azure.script_file;labelPerimeter=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="Script" vertex="1">
+          <mxGeometry height="70" width="65.8" x="1739" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="hxcMMMkfZtrT0rHP_S-D-8" edge="1" parent="1" source="hxcMMMkfZtrT0rHP_S-D-3" style="edgeStyle=none;curved=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.667;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=14;endArrow=open;endSize=14;sourcePerimeterSpacing=8;targetPerimeterSpacing=8;" target="hxcMMMkfZtrT0rHP_S-D-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hxcMMMkfZtrT0rHP_S-D-9" edge="1" parent="1" source="hxcMMMkfZtrT0rHP_S-D-3" style="edgeStyle=none;curved=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.433;entryY=0.031;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=14;endArrow=open;endSize=14;sourcePerimeterSpacing=8;targetPerimeterSpacing=8;" target="hxcMMMkfZtrT0rHP_S-D-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hxcMMMkfZtrT0rHP_S-D-10" edge="1" parent="1" source="hxcMMMkfZtrT0rHP_S-D-3" style="edgeStyle=none;curved=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.015;entryY=-0.05;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=14;endArrow=open;endSize=14;sourcePerimeterSpacing=8;targetPerimeterSpacing=8;" target="hxcMMMkfZtrT0rHP_S-D-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
